@@ -67,6 +67,14 @@ h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;text-trans
 .tagline{display:inline-block;color:#00150c;background:var(--mint);font-size:1.1rem;font-weight:900;
   padding:.35rem .9rem;clip-path:var(--clip-sm);transform:skewX(-6deg)}
 .intro{color:var(--muted);max-width:34rem;background:rgba(0,0,0,.72);padding:.8rem 1rem;clip-path:var(--clip)}
+/* Etiquetas de rol: arquitecto de software, DevOps, cloud, Kubernetes */
+.roles{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0 0;padding:0}
+.roles li{background:#0a0a0a;color:#fff;font-weight:900;text-transform:uppercase;letter-spacing:.06em;
+  font-size:.82rem;padding:.45rem .8rem;clip-path:var(--clip-sm);
+  box-shadow:inset 0 0 0 2px rgba(255,20,120,.75)}
+.roles li:nth-child(even){box-shadow:inset 0 0 0 2px rgba(43,255,176,.65)}
+.roles li span[aria-hidden]{color:var(--mint)}
+.roles li:nth-child(even) span[aria-hidden]{color:var(--pink-hot)}
 .actions{display:flex;gap:.8rem;flex-wrap:wrap;justify-content:flex-start;margin-top:1.4rem}
 .btn{display:inline-block;padding:.75rem 1.25rem;background:#0a0a0a;color:var(--mint);
   text-decoration:none;font-weight:900;clip-path:var(--clip-sm);
@@ -104,6 +112,25 @@ h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;text-trans
 .card::after{content:"";position:absolute;top:0;right:0;width:54px;height:54px;background:var(--pink);
   clip-path:polygon(100% 0,0 0,100% 100%);opacity:.9}
 .card h3{margin-top:0;color:var(--mint);text-transform:uppercase;letter-spacing:.06em}
+.card-icon{color:var(--pink-hot);text-shadow:2px 0 var(--mint)}
+.card.accent-mint .card-icon{color:var(--mint);text-shadow:2px 0 var(--pink)}
+/* Parafernalia DevOps/cloud/Kubernetes: pipeline, chips y terminal */
+.parafernalia{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
+  gap:1rem;align-items:center;margin-top:1rem;padding:1.2rem;clip-path:var(--clip);
+  background:linear-gradient(160deg,rgba(43,255,176,.14),transparent 45%),#050505;
+  box-shadow:inset 0 0 0 2px rgba(255,20,120,.55)}
+.parafernalia h3{margin:0;color:#fff;text-transform:uppercase;letter-spacing:.06em;
+  text-shadow:3px 0 var(--pink),-3px 0 var(--mint)}
+.pipeline{color:var(--mint);font-weight:900;letter-spacing:.04em;margin:.6rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
+.chips li{background:#0a0a0a;color:var(--muted);font-size:.8rem;font-weight:900;
+  padding:.3rem .65rem;clip-path:var(--clip-sm);box-shadow:inset 0 0 0 1px rgba(43,255,176,.55)}
+.chips li:nth-child(odd){box-shadow:inset 0 0 0 1px rgba(255,20,120,.65)}
+.terminal{margin:0;padding:1rem;overflow-x:auto;background:#000;color:var(--mint);
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85rem;line-height:1.7;
+  clip-path:var(--clip-sm);box-shadow:inset 0 0 0 2px rgba(43,255,176,.5),inset 0 14px 0 rgba(255,20,120,.35)}
+.terminal span{color:var(--pink-hot);font-weight:900}
+.terminal i{color:var(--muted);font-style:normal}
 .card.accent-mint::after{background:var(--mint)}
 .card.accent-pink{box-shadow:inset 0 0 0 2px rgba(255,20,120,.75)}
 a{color:var(--mint)}
@@ -118,6 +145,7 @@ footer{position:relative;z-index:1;background:rgba(0,0,0,.94);border-top:3px sol
   .tv{transform:none;width:min(100%,340px)}
   .hero-text{align-items:center;margin-left:0}
   h1{font-size:clamp(1.85rem,8.6vw,2.6rem)}
+  .roles{justify-content:center}
   .actions{justify-content:center}
   .menubar{justify-content:center}
   .menu{justify-content:center;margin-right:0}

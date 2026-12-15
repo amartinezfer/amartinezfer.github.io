@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alberto Martínez Fernández</title>
-<meta name="description" content="Web personal de Alberto Martínez Fernández. Nacido en Madrid, vive en Espartinas, Sevilla, España.">
+<meta name="description" content="Web personal de Alberto Martínez Fernández, arquitecto de software, DevOps, cloud y Kubernetes. Nacido en Madrid, vive en Espartinas, Sevilla, España.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,7 +25,13 @@
       <p class="live"><span class="dot" aria-hidden="true"></span><span data-i18n="live">EN DIRECTO</span></p>
       <h1 class="glitch" data-text="Alberto Martínez Fernández">Alberto Martínez Fernández</h1>
       <p class="tagline" data-i18n="tagline">Nacido en Madrid. Vive en Espartinas, Sevilla, España.</p>
-      <p class="intro" data-i18n="intro">Software, inteligencia artificial y fotografía. Esta es mi casa en la web: código propio, sin frameworks.</p>
+      <p class="intro" data-i18n="intro">Arquitecto de software, DevOps, cloud y Kubernetes. También inteligencia artificial y fotografía. Esta es mi casa en la web: código propio, sin frameworks.</p>
+      <ul class="roles">
+        <li><span aria-hidden="true">◈</span> <span data-i18n="roleArch">Arquitecto de software</span></li>
+        <li><span aria-hidden="true">∞</span> DevOps</li>
+        <li><span aria-hidden="true">☁</span> Cloud</li>
+        <li><span aria-hidden="true">⎈</span> Kubernetes</li>
+      </ul>
       <div class="actions">
         <a class="btn primary" href="#profesional" data-i18n="seePro">Ver sección profesional</a>
         <a class="btn" href="https://www.instagram.com/amartinezfer" rel="me noopener" target="_blank">Instagram @amartinezfer</a>
@@ -46,7 +52,7 @@
     </div>
   </div>
 
-  <div class="ticker" aria-hidden="true"><p>ALBERTO MARTÍNEZ FERNÁNDEZ <b>◆</b> MADRID → ESPARTINAS, SEVILLA <b>◆</b> UBABI <b>◆</b> IA CON JAVA <b>◆</b> FOTOGRAFÍA <b>◆</b> SEÑAL CAPRI <b>◆</b> ALBERTO MARTÍNEZ FERNÁNDEZ <b>◆</b> MADRID → ESPARTINAS, SEVILLA <b>◆</b> UBABI <b>◆</b> IA CON JAVA <b>◆</b> FOTOGRAFÍA <b>◆</b> SEÑAL CAPRI <b>◆</b>&nbsp;</p></div>
+  <div class="ticker" aria-hidden="true"><p>ALBERTO MARTÍNEZ FERNÁNDEZ <b>◆</b> ARQUITECTO DE SOFTWARE <b>◆</b> DEVOPS <b>◆</b> CLOUD <b>◆</b> KUBERNETES ⎈ <b>◆</b> MADRID → ESPARTINAS, SEVILLA <b>◆</b> UBABI <b>◆</b> IA CON JAVA <b>◆</b> FOTOGRAFÍA <b>◆</b> SEÑAL CAPRI <b>◆</b> ALBERTO MARTÍNEZ FERNÁNDEZ <b>◆</b> ARQUITECTO DE SOFTWARE <b>◆</b> DEVOPS <b>◆</b> CLOUD <b>◆</b> KUBERNETES ⎈ <b>◆</b> MADRID → ESPARTINAS, SEVILLA <b>◆</b> UBABI <b>◆</b> IA CON JAVA <b>◆</b> FOTOGRAFÍA <b>◆</b> SEÑAL CAPRI <b>◆</b>&nbsp;</p></div>
 
   <section id="sobre-mi" class="panel">
     <h2 data-i18n="aboutTitle">Sobre mí</h2>
@@ -68,8 +74,24 @@
 
   <section id="profesional" class="panel">
     <h2 data-i18n="proTitle">Profesional</h2>
-    <p class="note" data-i18n="proNote">Sección en preparación: esto es lo que ya se puede contar, sin inventar nada.</p>
+    <p class="note" data-i18n="proNote">Del diseño del sistema a producción: arquitectura, plataforma, despliegue y operación.</p>
     <div class="grid">
+      <article class="card accent-pink">
+        <h3><span class="card-icon" aria-hidden="true">◈</span> <span data-i18n="archTitle">Arquitectura de software</span></h3>
+        <p data-i18n="archText">Diseño de sistemas y decisiones técnicas: APIs, integración, modularidad y evolución del software sin perder de vista el mantenimiento.</p>
+      </article>
+      <article class="card accent-mint">
+        <h3><span class="card-icon" aria-hidden="true">∞</span> DevOps</h3>
+        <p data-i18n="devopsText">Automatización de principio a fin: CI/CD, GitOps, observabilidad y despliegues repetibles, medibles y reversibles.</p>
+      </article>
+      <article class="card accent-pink">
+        <h3><span class="card-icon" aria-hidden="true">☁</span> Cloud</h3>
+        <p data-i18n="cloudText">Plataformas en la nube e infraestructura como código: entornos reproducibles, seguridad y costes bajo control.</p>
+      </article>
+      <article class="card accent-mint">
+        <h3><span class="card-icon" aria-hidden="true">⎈</span> Kubernetes</h3>
+        <p data-i18n="k8sText">Contenedores y orquestación: despliegues, escalado, Helm y operación de servicios en clúster.</p>
+      </article>
       <article class="card accent-pink">
         <h3>UBABI</h3>
         <p data-i18n="ubabiText">ABI binaria universal: esquemas .ubabi, compilador, códecs y wrappers generados para C, Rust, Java, Ada y Go, con editor visual.</p>
@@ -83,6 +105,19 @@
         <p data-i18n="photoText">Portafolio fotográfico en Instagram: Espartinas y Sevilla, todas las fotos son mías.</p>
         <p><a href="https://www.instagram.com/amartinezfer" rel="me noopener" target="_blank">@amartinezfer</a></p>
       </article>
+    </div>
+    <div class="parafernalia">
+      <div>
+        <h3 data-i18n="paraTitle">La parafernalia</h3>
+        <p class="pipeline" data-i18n="pipelineText">código → build → test → imagen → despliegue → observabilidad</p>
+        <ul class="chips">
+          <li>CI/CD</li><li>GitOps</li><li>IaC</li><li>Helm</li><li>kubectl</li>
+          <li>containers</li><li>pipelines</li><li>clusters</li><li>APIs</li>
+        </ul>
+      </div>
+      <pre class="terminal" aria-hidden="true"><span>$</span> kubectl get pods -A
+<span>$</span> helm upgrade --install app ./chart
+<span>$</span> git push <i># GitOps → producción</i></pre>
     </div>
   </section>
 
