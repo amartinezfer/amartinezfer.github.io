@@ -114,14 +114,18 @@ h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;text-trans
 .card h3{margin-top:0;color:var(--mint);text-transform:uppercase;letter-spacing:.06em}
 .card-icon{color:var(--pink-hot);text-shadow:2px 0 var(--mint)}
 .card.accent-mint .card-icon{color:var(--mint);text-shadow:2px 0 var(--pink)}
-/* Parafernalia DevOps/cloud/Kubernetes: pipeline, chips y terminal */
-.parafernalia{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
+/* El taller: trayectoria desde 1998, pipeline, chips, línea de tiempo y terminal */
+.taller{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
   gap:1rem;align-items:center;margin-top:1rem;padding:1.2rem;clip-path:var(--clip);
   background:linear-gradient(160deg,rgba(43,255,176,.14),transparent 45%),#050505;
   box-shadow:inset 0 0 0 2px rgba(255,20,120,.55)}
-.parafernalia h3{margin:0;color:#fff;text-transform:uppercase;letter-spacing:.06em;
+.taller h3{margin:0;color:#fff;text-transform:uppercase;letter-spacing:.06em;
   text-shadow:3px 0 var(--pink),-3px 0 var(--mint)}
+.para-text{color:var(--muted);margin:.6rem 0 0}
 .pipeline{color:var(--mint);font-weight:900;letter-spacing:.04em;margin:.6rem 0}
+.timeline{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;list-style:none;margin:.9rem 0 0;padding:0;color:var(--muted);font-size:.85rem}
+.timeline b{color:var(--pink-hot);letter-spacing:.06em;text-transform:uppercase}
+.timeline li:last-child b{color:var(--mint)}
 .chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
 .chips li{background:#0a0a0a;color:var(--muted);font-size:.8rem;font-weight:900;
   padding:.3rem .65rem;clip-path:var(--clip-sm);box-shadow:inset 0 0 0 1px rgba(43,255,176,.55)}
