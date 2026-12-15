@@ -45,7 +45,7 @@ body{margin:0;color:var(--text);line-height:1.6;
   clip-path:var(--clip-sm)}
 .lang button[aria-pressed="true"]{background:var(--mint);color:#00150c;font-weight:900}
 main{position:relative;z-index:1;margin:0 auto;padding:2rem clamp(1rem,3vw,3rem) 3rem;max-width:1560px}
-.hero{display:grid;grid-template-columns:minmax(280px,440px) minmax(0,1fr);align-items:center;
+.hero{display:grid;grid-template-columns:minmax(224px,352px) minmax(0,1fr);align-items:center;
   column-gap:clamp(3rem,5vw,5.5rem);padding:.5rem 0 2.2rem;text-align:left}
 .hero-text{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;
   min-width:0;max-width:100%;margin-left:0}
@@ -83,7 +83,7 @@ h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;text-trans
 .btn.primary{background:var(--pink);color:#fff;box-shadow:inset 0 0 0 2px #fff,0 0 22px rgba(255,20,120,.7)}
 .btn.primary:hover{background:var(--pink-hot);color:#fff}
 /* Marco TV del retrato, como la pantalla de Max Headroom */
-.tv{margin:0;width:100%;max-width:440px;position:relative;z-index:1;background:#000;padding:10px;clip-path:var(--clip);
+.tv{margin:0;width:100%;max-width:352px;position:relative;z-index:1;background:#000;padding:10px;clip-path:var(--clip);
   box-shadow:0 0 0 3px var(--pink),0 0 0 6px #000,0 0 0 8px var(--mint),0 24px 60px rgba(0,0,0,.75),0 0 44px rgba(255,20,120,.55);
   transform:rotate(-1.2deg)}
 .tv-photo{position:relative}
@@ -146,7 +146,7 @@ footer{position:relative;z-index:1;background:rgba(0,0,0,.94);border-top:3px sol
 @media (max-width:860px){
   main{padding:1.4rem 1rem 2.4rem}
   .hero{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:1.2rem}
-  .tv{transform:none;width:min(100%,340px)}
+  .tv{transform:none;width:min(100%,272px)}
   .hero-text{align-items:center;margin-left:0}
   h1{font-size:clamp(1.85rem,8.6vw,2.6rem)}
   .roles{justify-content:center}
