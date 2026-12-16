@@ -4,7 +4,6 @@
 const TEXTS = {
   es: {
     navAbout: "Sobre mí", navPro: "Profesional", navContact: "Contacto",
-    live: "EN DIRECTO",
     tagline: "Nacido en Madrid, viviendo en Sevilla",
     intro: "Arquitecto de software, diseñando e implementando soluciones en tiempo real, carga y tráfico aéreo desde 1998.",
     roleArch: "Arquitecto de software",
@@ -15,7 +14,7 @@ const TEXTS = {
     bornTitle: "Origen", bornText: "Nacido en Madrid, España.",
     homeTitle: "Donde vivo", homeText: "Sevilla, España.",
     interestsTitle: "Intereses",
-    interestsText: "Tecnología, filosofía, ética, software como ser vivo y fotografía callejera.",
+    interestsText: "Tecnología, filosofía, ética y fotografía callejera.",
     proTitle: "Profesional",
     proNote: "Desde 1998, del tiempo real y los protocolos a la arquitectura, la plataforma y la operación en producción.",
     archTitle: "Arquitectura de software",
@@ -24,7 +23,7 @@ const TEXTS = {
     cloudText: "Plataformas en la nube e infraestructura como código: entornos reproducibles, seguridad y costes bajo control.",
     k8sText: "Contenedores y orquestación: despliegues, escalado, Helm y operación de servicios en clúster.",
     realtimeTitle: "Tiempo real y automáticos",
-    realtimeText: "Mi oficio desde 1998: software que responde en plazo y sistemas automáticos que tienen que funcionar siempre, también cuando nadie está mirando.",
+    realtimeText: "Software que responde en plazo y sistemas automáticos que tienen que funcionar siempre, también cuando nadie está mirando.",
     protocolsTitle: "Protocolos de comunicaciones",
     protocolsText: "Diseño e implementación de protocolos: tramas, estados, tiempos y errores, para que sistemas distintos se entiendan sin ambigüedad.",
     stackTitle: "Lenguajes y plataformas",
@@ -49,12 +48,10 @@ const TEXTS = {
     javaText: "AI engineering con Java: informes y análisis semanales sobre cómo construir con IA de forma defensiva y verificable.",
     photoTitle: "Fotografía",
     photoText: "Portafolio fotográfico en Instagram: Sevilla, todas las fotos son mías.",
-    contactTitle: "Contacto", emailLabel: "Correo",
-    footer: "Hecha a mano: HTML, CSS y JS propios."
+    contactTitle: "Contacto", emailLabel: "Correo"
   },
   en: {
     navAbout: "About me", navPro: "Professional", navContact: "Contact",
-    live: "LIVE",
     tagline: "Born in Madrid, living in Seville",
     intro: "Software architect, designing and implementing real-time, air cargo and air traffic solutions since 1998.",
     roleArch: "Software architect",
@@ -65,7 +62,7 @@ const TEXTS = {
     bornTitle: "Origin", bornText: "Born in Madrid, Spain.",
     homeTitle: "Where I live", homeText: "Seville, Spain.",
     interestsTitle: "Interests",
-    interestsText: "Technology, philosophy, ethics, software as a living being and street photography.",
+    interestsText: "Technology, philosophy, ethics and street photography.",
     proTitle: "Professional",
     proNote: "Since 1998, from real-time systems and protocols to architecture, platform and operations in production.",
     archTitle: "Software architecture",
@@ -74,7 +71,7 @@ const TEXTS = {
     cloudText: "Cloud platforms and infrastructure as code: reproducible environments, security and costs under control.",
     k8sText: "Containers and orchestration: deployments, scaling, Helm and operating services on a cluster.",
     realtimeTitle: "Real-time and automatic systems",
-    realtimeText: "My trade since 1998: software that answers on deadline and automatic systems that have to keep working, even when nobody is watching.",
+    realtimeText: "Software that answers on deadline and automatic systems that have to keep working, even when nobody is watching.",
     protocolsTitle: "Communications protocols",
     protocolsText: "Protocol design and implementation: frames, states, timing and errors, so different systems understand each other without ambiguity.",
     stackTitle: "Languages and platforms",
@@ -99,8 +96,7 @@ const TEXTS = {
     javaText: "AI engineering with Java: weekly reports and analysis on building with AI in a defensive, verifiable way.",
     photoTitle: "Photography",
     photoText: "Photographic portfolio on Instagram: Seville, all photos are mine.",
-    contactTitle: "Contact", emailLabel: "Email",
-    footer: "Handmade: my own HTML, CSS and JS."
+    contactTitle: "Contact", emailLabel: "Email"
   }
 };
 
