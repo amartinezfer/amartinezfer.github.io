@@ -45,16 +45,11 @@ main{position:relative;z-index:1;margin:0 auto;padding:2rem clamp(1rem,3vw,3rem)
   column-gap:clamp(3rem,5vw,5.5rem);padding:.5rem 0 2.2rem;text-align:left}
 .hero-text{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;
   min-width:0;max-width:100%;margin-left:0}
-h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;text-transform:uppercase;max-width:100%;overflow-wrap:break-word;
-  font-weight:900;letter-spacing:-.01em}
-.glitch{position:relative;text-shadow:4px 0 var(--pink),-4px 0 var(--mint)}
-.glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;overflow:hidden}
-.glitch::before{color:var(--pink);clip-path:inset(12% 0 58% 0);transform:translateX(-5px);
-  animation:glitch-a 2.8s steps(1) infinite}
-.glitch::after{color:var(--mint);clip-path:inset(62% 0 8% 0);transform:translateX(5px);
-  animation:glitch-b 3.4s steps(1) infinite}
-@keyframes glitch-a{0%,88%{opacity:0}90%,96%{opacity:.85;transform:translateX(-8px)}98%,100%{opacity:0}}
-@keyframes glitch-b{0%,80%{opacity:0}84%,92%{opacity:.8;transform:translateX(8px)}95%,100%{opacity:0}}
+/* Nombre completo con el mismo formato que el encabezado «Sobre mí» */
+h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;color:#fff;text-transform:uppercase;max-width:100%;overflow-wrap:break-word;
+  font-weight:900;letter-spacing:.05em;text-shadow:3px 0 var(--pink),-3px 0 var(--mint);
+  transform:skewX(-6deg);display:inline-block}
+h1::before{content:"▸▸ ";color:var(--mint);text-shadow:none}
 .tagline{display:inline-block;color:#00150c;background:var(--mint);font-size:1.1rem;font-weight:900;
   padding:.35rem .9rem;clip-path:var(--clip-sm);transform:skewX(-6deg)}
 .intro{color:var(--muted);max-width:34rem;background:rgba(0,0,0,.72);padding:.8rem 1rem;clip-path:var(--clip)}
@@ -79,9 +74,6 @@ h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:.98;margin:1rem 0;text-trans
   transform:rotate(-1.2deg)}
 .tv-photo{position:relative}
 .tv img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;clip-path:var(--clip-sm)}
-.tv figcaption{padding:.65rem .8rem .2rem;color:#fff;font-weight:900;letter-spacing:.2em;
-  font-size:.82rem;text-transform:uppercase}
-.tv figcaption::before{content:"◆ ";color:var(--pink-hot)}
 .ticker{position:relative;z-index:1;overflow:hidden;background:#000;border-block:3px solid var(--pink);
   box-shadow:0 3px 0 var(--mint);padding:.45rem 0;margin:0 0 2rem}
 .ticker p{margin:0;white-space:nowrap;color:var(--mint);font-weight:900;letter-spacing:.18em;
@@ -147,6 +139,6 @@ footer{position:relative;z-index:1;background:rgba(0,0,0,.94);border-top:3px sol
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .glitch::before,.glitch::after,.ticker p,.vhs{animation:none}
+  .ticker p,.vhs{animation:none}
   .vhs{display:none}
 }
